@@ -1,0 +1,22 @@
+[
+  {
+    "categoria": "convention",
+    "ocorrencias": 1069,
+    "percentual": 61.12
+  },
+  {
+    "categoria": "refactor",
+    "ocorrencias": 440,
+    "percentual": 25.16
+  },
+  {
+    "categoria": "error",
+    "ocorrencias": 134,
+    "percentual": 7.66
+  },
+  {
+    "categoria": "warning",
+    "ocorrencias": 106,
+    "percentual": 6.06
+  }
+]

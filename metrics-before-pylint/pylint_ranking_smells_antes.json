@@ -1,0 +1,74 @@
+[
+  {
+    "simbolo": "duplicate-code",
+    "ocorrencias": 85
+  },
+  {
+    "simbolo": "too-many-arguments",
+    "ocorrencias": 65
+  },
+  {
+    "simbolo": "too-many-positional-arguments",
+    "ocorrencias": 65
+  },
+  {
+    "simbolo": "too-many-locals",
+    "ocorrencias": 62
+  },
+  {
+    "simbolo": "cyclic-import",
+    "ocorrencias": 53
+  },
+  {
+    "simbolo": "use-dict-literal",
+    "ocorrencias": 22
+  },
+  {
+    "simbolo": "too-many-instance-attributes",
+    "ocorrencias": 22
+  },
+  {
+    "simbolo": "no-else-return",
+    "ocorrencias": 14
+  },
+  {
+    "simbolo": "too-many-branches",
+    "ocorrencias": 12
+  },
+  {
+    "simbolo": "too-few-public-methods",
+    "ocorrencias": 12
+  },
+  {
+    "simbolo": "consider-using-from-import",
+    "ocorrencias": 6
+  },
+  {
+    "simbolo": "too-many-statements",
+    "ocorrencias": 4
+  },
+  {
+    "simbolo": "super-with-arguments",
+    "ocorrencias": 3
+  },
+  {
+    "simbolo": "consider-merging-isinstance",
+    "ocorrencias": 2
+  },
+  {
+    "simbolo": "too-many-nested-blocks",
+    "ocorrencias": 2
+  },
+  {
+    "simbolo": "simplifiable-if-expression",
+    "ocorrencias": 1
+  },
+  {
+    "simbolo": "consider-using-in",
+    "ocorrencias": 1
+  },
+  {
+    "simbolo": "too-many-return-statements",
+    "ocorrencias": 1
+  }
+]

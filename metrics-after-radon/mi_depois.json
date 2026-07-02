@@ -1,0 +1,634 @@
+{
+  "doctr/__init__.py": {
+    "mi": 100.0,
+    "rank": "A"
+  },
+  "doctr/file_utils.py": {
+    "mi": 99.3207331414139,
+    "rank": "A"
+  },
+  "doctr/version.py": {
+    "mi": 100.0,
+    "rank": "A"
+  },
+  "doctr/cli/__init__.py": {
+    "mi": 100.0,
+    "rank": "A"
+  },
+  "doctr/cli/main.py": {
+    "mi": 100.0,
+    "rank": "A"
+  },
+  "doctr/contrib/__init__.py": {
+    "mi": 100.0,
+    "rank": "A"
+  },
+  "doctr/contrib/base.py": {
+    "mi": 71.47966977648805,
+    "rank": "A"
+  },
+  "doctr/contrib/artefacts.py": {
+    "mi": 68.56487112711892,
+    "rank": "A"
+  },
+  "doctr/datasets/__init__.py": {
+    "mi": 100.0,
+    "rank": "A"
+  },
+  "doctr/datasets/detection.py": {
+    "mi": 81.10917044904046,
+    "rank": "A"
+  },
+  "doctr/datasets/doc_artefacts.py": {
+    "mi": 82.06926114746021,
+    "rank": "A"
+  },
+  "doctr/datasets/funsd.py": {
+    "mi": 73.11815807592441,
+    "rank": "A"
+  },
+  "doctr/datasets/ic03.py": {
+    "mi": 69.54628545758892,
+    "rank": "A"
+  },
+  "doctr/datasets/ic13.py": {
+    "mi": 74.57646831237483,
+    "rank": "A"
+  },
+  "doctr/datasets/iiit5k.py": {
+    "mi": 73.47429456388616,
+    "rank": "A"
+  },
+  "doctr/datasets/iiithws.py": {
+    "mi": 84.13103835480055,
+    "rank": "A"
+  },
+  "doctr/datasets/imgur5k.py": {
+    "mi": 62.98358845092902,
+    "rank": "A"
+  },
+  "doctr/datasets/layout.py": {
+    "mi": 75.92456777718913,
+    "rank": "A"
+  },
+  "doctr/datasets/mjsynth.py": {
+    "mi": 83.60660242410904,
+    "rank": "A"
+  },
+  "doctr/datasets/ocr.py": {
+    "mi": 88.27573939575385,
+    "rank": "A"
+  },
+  "doctr/datasets/orientation.py": {
+    "mi": 100.0,
+    "rank": "A"
+  },
+  "doctr/datasets/recognition.py": {
+    "mi": 96.32562304309891,
+    "rank": "A"
+  },
+  "doctr/datasets/sroie.py": {
+    "mi": 71.89819952636765,
+    "rank": "A"
+  },
+  "doctr/datasets/svhn.py": {
+    "mi": 66.39749641466102,
+    "rank": "A"
+  },
+  "doctr/datasets/svt.py": {
+    "mi": 70.9098886674252,
+    "rank": "A"
+  },
+  "doctr/datasets/synthtext.py": {
+    "mi": 63.213192053684246,
+    "rank": "A"
+  },
+  "doctr/datasets/utils.py": {
+    "mi": 61.81395398190359,
+    "rank": "A"
+  },
+  "doctr/datasets/vocabs.py": {
+    "mi": 53.07559351939625,
+    "rank": "A"
+  },
+  "doctr/datasets/wildreceipt.py": {
+    "mi": 72.5079411191172,
+    "rank": "A"
+  },
+  "doctr/datasets/coco_text.py": {
+    "mi": 67.29095099485401,
+    "rank": "A"
+  },
+  "doctr/datasets/cord.py": {
+    "mi": 68.02388161628055,
+    "rank": "A"
+  },
+  "doctr/datasets/datasets/__init__.py": {
+    "mi": 100.0,
+    "rank": "A"
+  },
+  "doctr/datasets/datasets/base.py": {
+    "mi": 68.3368935868424,
+    "rank": "A"
+  },
+  "doctr/datasets/datasets/pytorch.py": {
+    "mi": 70.90294795102365,
+    "rank": "A"
+  },
+  "doctr/datasets/generator/__init__.py": {
+    "mi": 100.0,
+    "rank": "A"
+  },
+  "doctr/datasets/generator/base.py": {
+    "mi": 61.88110233478643,
+    "rank": "A"
+  },
+  "doctr/datasets/generator/pytorch.py": {
+    "mi": 100.0,
+    "rank": "A"
+  },
+  "doctr/io/__init__.py": {
+    "mi": 100.0,
+    "rank": "A"
+  },
+  "doctr/io/elements.py": {
+    "mi": 34.66963571778222,
+    "rank": "A"
+  },
+  "doctr/io/html.py": {
+    "mi": 100.0,
+    "rank": "A"
+  },
+  "doctr/io/pdf.py": {
+    "mi": 100.0,
+    "rank": "A"
+  },
+  "doctr/io/reader.py": {
+    "mi": 87.1377123204504,
+    "rank": "A"
+  },
+  "doctr/io/image/__init__.py": {
+    "mi": 100.0,
+    "rank": "A"
+  },
+  "doctr/io/image/base.py": {
+    "mi": 88.70356661563386,
+    "rank": "A"
+  },
+  "doctr/io/image/pytorch.py": {
+    "mi": 76.89208728195442,
+    "rank": "A"
+  },
+  "doctr/models/__init__.py": {
+    "mi": 100.0,
+    "rank": "A"
+  },
+  "doctr/models/builder.py": {
+    "mi": 49.034758273268935,
+    "rank": "A"
+  },
+  "doctr/models/core.py": {
+    "mi": 100.0,
+    "rank": "A"
+  },
+  "doctr/models/zoo.py": {
+    "mi": 100.0,
+    "rank": "A"
+  },
+  "doctr/models/_utils.py": {
+    "mi": 55.830980438653164,
+    "rank": "A"
+  },
+  "doctr/models/classification/__init__.py": {
+    "mi": 100.0,
+    "rank": "A"
+  },
+  "doctr/models/classification/zoo.py": {
+    "mi": 85.08617757874728,
+    "rank": "A"
+  },
+  "doctr/models/classification/magc_resnet/__init__.py": {
+    "mi": 100.0,
+    "rank": "A"
+  },
+  "doctr/models/classification/magc_resnet/pytorch.py": {
+    "mi": 73.46304620937282,
+    "rank": "A"
+  },
+  "doctr/models/classification/mobilenet/__init__.py": {
+    "mi": 100.0,
+    "rank": "A"
+  },
+  "doctr/models/classification/mobilenet/pytorch.py": {
+    "mi": 81.24060227107387,
+    "rank": "A"
+  },
+  "doctr/models/classification/predictor/__init__.py": {
+    "mi": 100.0,
+    "rank": "A"
+  },
+  "doctr/models/classification/predictor/pytorch.py": {
+    "mi": 79.15903653298408,
+    "rank": "A"
+  },
+  "doctr/models/classification/resnet/__init__.py": {
+    "mi": 100.0,
+    "rank": "A"
+  },
+  "doctr/models/classification/resnet/pytorch.py": {
+    "mi": 66.74238090882045,
+    "rank": "A"
+  },
+  "doctr/models/classification/textnet/__init__.py": {
+    "mi": 100.0,
+    "rank": "A"
+  },
+  "doctr/models/classification/textnet/pytorch.py": {
+    "mi": 71.3484404729193,
+    "rank": "A"
+  },
+  "doctr/models/classification/vgg/__init__.py": {
+    "mi": 100.0,
+    "rank": "A"
+  },
+  "doctr/models/classification/vgg/pytorch.py": {
+    "mi": 87.28600294195472,
+    "rank": "A"
+  },
+  "doctr/models/classification/vip/__init__.py": {
+    "mi": 100.0,
+    "rank": "A"
+  },
+  "doctr/models/classification/vip/pytorch.py": {
+    "mi": 61.59890126003692,
+    "rank": "A"
+  },
+  "doctr/models/classification/vip/layers/__init__.py": {
+    "mi": 100.0,
+    "rank": "A"
+  },
+  "doctr/models/classification/vip/layers/pytorch.py": {
+    "mi": 49.640447118720346,
+    "rank": "A"
+  },
+  "doctr/models/classification/vit/__init__.py": {
+    "mi": 100.0,
+    "rank": "A"
+  },
+  "doctr/models/classification/vit/pytorch.py": {
+    "mi": 82.54518517487857,
+    "rank": "A"
+  },
+  "doctr/models/classification/vit_det/__init__.py": {
+    "mi": 100.0,
+    "rank": "A"
+  },
+  "doctr/models/classification/vit_det/pytorch.py": {
+    "mi": 60.70834164141585,
+    "rank": "A"
+  },
+  "doctr/models/classification/vit_det/layers/__init__.py": {
+    "mi": 100.0,
+    "rank": "A"
+  },
+  "doctr/models/classification/vit_det/layers/pytorch.py": {
+    "mi": 63.674708114072175,
+    "rank": "A"
+  },
+  "doctr/models/detection/__init__.py": {
+    "mi": 100.0,
+    "rank": "A"
+  },
+  "doctr/models/detection/core.py": {
+    "mi": 76.43163379841286,
+    "rank": "A"
+  },
+  "doctr/models/detection/zoo.py": {
+    "mi": 86.59913164216556,
+    "rank": "A"
+  },
+  "doctr/models/detection/_utils/__init__.py": {
+    "mi": 100.0,
+    "rank": "A"
+  },
+  "doctr/models/detection/_utils/pytorch.py": {
+    "mi": 72.94404058873454,
+    "rank": "A"
+  },
+  "doctr/models/detection/_utils/base.py": {
+    "mi": 79.04546309357397,
+    "rank": "A"
+  },
+  "doctr/models/detection/differentiable_binarization/__init__.py": {
+    "mi": 100.0,
+    "rank": "A"
+  },
+  "doctr/models/detection/differentiable_binarization/pytorch.py": {
+    "mi": 52.44242320815484,
+    "rank": "A"
+  },
+  "doctr/models/detection/differentiable_binarization/base.py": {
+    "mi": 43.311263064494376,
+    "rank": "A"
+  },
+  "doctr/models/detection/fast/__init__.py": {
+    "mi": 100.0,
+    "rank": "A"
+  },
+  "doctr/models/detection/fast/base.py": {
+    "mi": 54.35623308452886,
+    "rank": "A"
+  },
+  "doctr/models/detection/fast/pytorch.py": {
+    "mi": 52.26321919778718,
+    "rank": "A"
+  },
+  "doctr/models/detection/linknet/__init__.py": {
+    "mi": 100.0,
+    "rank": "A"
+  },
+  "doctr/models/detection/linknet/base.py": {
+    "mi": 54.703313635366904,
+    "rank": "A"
+  },
+  "doctr/models/detection/linknet/pytorch.py": {
+    "mi": 56.00945856966551,
+    "rank": "A"
+  },
+  "doctr/models/detection/predictor/__init__.py": {
+    "mi": 100.0,
+    "rank": "A"
+  },
+  "doctr/models/detection/predictor/pytorch.py": {
+    "mi": 87.01535545849522,
+    "rank": "A"
+  },
+  "doctr/models/factory/__init__.py": {
+    "mi": 100.0,
+    "rank": "A"
+  },
+  "doctr/models/factory/hub.py": {
+    "mi": 67.49313953951133,
+    "rank": "A"
+  },
+  "doctr/models/kie_predictor/__init__.py": {
+    "mi": 100.0,
+    "rank": "A"
+  },
+  "doctr/models/kie_predictor/base.py": {
+    "mi": 94.63444141387768,
+    "rank": "A"
+  },
+  "doctr/models/kie_predictor/pytorch.py": {
+    "mi": 62.71162043081381,
+    "rank": "A"
+  },
+  "doctr/models/layout/__init__.py": {
+    "mi": 100.0,
+    "rank": "A"
+  },
+  "doctr/models/layout/zoo.py": {
+    "mi": 88.9335569722248,
+    "rank": "A"
+  },
+  "doctr/models/layout/lw_detr/__init__.py": {
+    "mi": 100.0,
+    "rank": "A"
+  },
+  "doctr/models/layout/lw_detr/base.py": {
+    "mi": 54.40877862049105,
+    "rank": "A"
+  },
+  "doctr/models/layout/lw_detr/pytorch.py": {
+    "mi": 31.365117024745096,
+    "rank": "A"
+  },
+  "doctr/models/layout/lw_detr/layers/__init__.py": {
+    "mi": 100.0,
+    "rank": "A"
+  },
+  "doctr/models/layout/lw_detr/layers/pytorch.py": {
+    "mi": 43.687484181356865,
+    "rank": "A"
+  },
+  "doctr/models/layout/predictor/__init__.py": {
+    "mi": 100.0,
+    "rank": "A"
+  },
+  "doctr/models/layout/predictor/pytorch.py": {
+    "mi": 86.70476301279709,
+    "rank": "A"
+  },
+  "doctr/models/modules/__init__.py": {
+    "mi": 100.0,
+    "rank": "A"
+  },
+  "doctr/models/modules/layers/__init__.py": {
+    "mi": 100.0,
+    "rank": "A"
+  },
+  "doctr/models/modules/layers/pytorch.py": {
+    "mi": 48.03097070075639,
+    "rank": "A"
+  },
+  "doctr/models/modules/transformer/__init__.py": {
+    "mi": 100.0,
+    "rank": "A"
+  },
+  "doctr/models/modules/transformer/pytorch.py": {
+    "mi": 57.40890445823635,
+    "rank": "A"
+  },
+  "doctr/models/modules/vision_transformer/__init__.py": {
+    "mi": 100.0,
+    "rank": "A"
+  },
+  "doctr/models/modules/vision_transformer/pytorch.py": {
+    "mi": 70.33944192327188,
+    "rank": "A"
+  },
+  "doctr/models/predictor/__init__.py": {
+    "mi": 100.0,
+    "rank": "A"
+  },
+  "doctr/models/predictor/base.py": {
+    "mi": 61.66396707768392,
+    "rank": "A"
+  },
+  "doctr/models/predictor/pytorch.py": {
+    "mi": 71.11918938655462,
+    "rank": "A"
+  },
+  "doctr/models/preprocessor/__init__.py": {
+    "mi": 100.0,
+    "rank": "A"
+  },
+  "doctr/models/preprocessor/pytorch.py": {
+    "mi": 63.02570952310862,
+    "rank": "A"
+  },
+  "doctr/models/recognition/__init__.py": {
+    "mi": 100.0,
+    "rank": "A"
+  },
+  "doctr/models/recognition/core.py": {
+    "mi": 94.511660906746,
+    "rank": "A"
+  },
+  "doctr/models/recognition/utils.py": {
+    "mi": 66.43541174581782,
+    "rank": "A"
+  },
+  "doctr/models/recognition/zoo.py": {
+    "mi": 86.55904724519617,
+    "rank": "A"
+  },
+  "doctr/models/recognition/crnn/__init__.py": {
+    "mi": 100.0,
+    "rank": "A"
+  },
+  "doctr/models/recognition/crnn/pytorch.py": {
+    "mi": 64.19449794253414,
+    "rank": "A"
+  },
+  "doctr/models/recognition/master/__init__.py": {
+    "mi": 100.0,
+    "rank": "A"
+  },
+  "doctr/models/recognition/master/base.py": {
+    "mi": 89.21958894502451,
+    "rank": "A"
+  },
+  "doctr/models/recognition/master/pytorch.py": {
+    "mi": 60.90491337347363,
+    "rank": "A"
+  },
+  "doctr/models/recognition/parseq/__init__.py": {
+    "mi": 100.0,
+    "rank": "A"
+  },
+  "doctr/models/recognition/parseq/base.py": {
+    "mi": 91.4081114127317,
+    "rank": "A"
+  },
+  "doctr/models/recognition/parseq/pytorch.py": {
+    "mi": 45.513476197904886,
+    "rank": "A"
+  },
+  "doctr/models/recognition/predictor/__init__.py": {
+    "mi": 100.0,
+    "rank": "A"
+  },
+  "doctr/models/recognition/predictor/_utils.py": {
+    "mi": 69.08734559750626,
+    "rank": "A"
+  },
+  "doctr/models/recognition/predictor/pytorch.py": {
+    "mi": 81.80774803326533,
+    "rank": "A"
+  },
+  "doctr/models/recognition/sar/__init__.py": {
+    "mi": 100.0,
+    "rank": "A"
+  },
+  "doctr/models/recognition/sar/pytorch.py": {
+    "mi": 55.51095682951107,
+    "rank": "A"
+  },
+  "doctr/models/recognition/viptr/__init__.py": {
+    "mi": 100.0,
+    "rank": "A"
+  },
+  "doctr/models/recognition/viptr/pytorch.py": {
+    "mi": 65.01650149291774,
+    "rank": "A"
+  },
+  "doctr/models/recognition/vitstr/__init__.py": {
+    "mi": 100.0,
+    "rank": "A"
+  },
+  "doctr/models/recognition/vitstr/base.py": {
+    "mi": 93.27199088454829,
+    "rank": "A"
+  },
+  "doctr/models/recognition/vitstr/pytorch.py": {
+    "mi": 66.10847812332393,
+    "rank": "A"
+  },
+  "doctr/models/utils/__init__.py": {
+    "mi": 100.0,
+    "rank": "A"
+  },
+  "doctr/models/utils/pytorch.py": {
+    "mi": 47.390431418741436,
+    "rank": "A"
+  },
+  "doctr/transforms/__init__.py": {
+    "mi": 100.0,
+    "rank": "A"
+  },
+  "doctr/transforms/functional/__init__.py": {
+    "mi": 100.0,
+    "rank": "A"
+  },
+  "doctr/transforms/functional/base.py": {
+    "mi": 60.22707209570427,
+    "rank": "A"
+  },
+  "doctr/transforms/functional/pytorch.py": {
+    "mi": 67.37888179564435,
+    "rank": "A"
+  },
+  "doctr/transforms/modules/__init__.py": {
+    "mi": 100.0,
+    "rank": "A"
+  },
+  "doctr/transforms/modules/base.py": {
+    "mi": 51.20805415793129,
+    "rank": "A"
+  },
+  "doctr/transforms/modules/pytorch.py": {
+    "mi": 31.140299174094174,
+    "rank": "A"
+  },
+  "doctr/utils/__init__.py": {
+    "mi": 100.0,
+    "rank": "A"
+  },
+  "doctr/utils/common_types.py": {
+    "mi": 78.03608735757167,
+    "rank": "A"
+  },
+  "doctr/utils/data.py": {
+    "mi": 70.01575271960279,
+    "rank": "A"
+  },
+  "doctr/utils/fonts.py": {
+    "mi": 93.7525125804436,
+    "rank": "A"
+  },
+  "doctr/utils/geometry.py": {
+    "mi": 46.953183521948006,
+    "rank": "A"
+  },
+  "doctr/utils/multithreading.py": {
+    "mi": 78.35184667359371,
+    "rank": "A"
+  },
+  "doctr/utils/reconstitution.py": {
+    "mi": 62.482846244084755,
+    "rank": "A"
+  },
+  "doctr/utils/repr.py": {
+    "mi": 67.69254169764837,
+    "rank": "A"
+  },
+  "doctr/utils/visualization.py": {
+    "mi": 50.89481778965066,
+    "rank": "A"
+  },
+  "doctr/utils/metrics.py": {
+    "mi": 34.189191688887846,
+    "rank": "A"
+  }
+}

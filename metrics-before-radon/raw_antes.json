@@ -1,0 +1,1424 @@
+{
+  "doctr/__init__.py": {
+    "loc": 2,
+    "lloc": 2,
+    "sloc": 2,
+    "comments": 1,
+    "multi": 0,
+    "blank": 0,
+    "single_comments": 0
+  },
+  "doctr/file_utils.py": {
+    "loc": 30,
+    "lloc": 13,
+    "sloc": 14,
+    "comments": 4,
+    "multi": 6,
+    "blank": 7,
+    "single_comments": 3
+  },
+  "doctr/version.py": {
+    "loc": 1,
+    "lloc": 1,
+    "sloc": 1,
+    "comments": 0,
+    "multi": 0,
+    "blank": 0,
+    "single_comments": 0
+  },
+  "doctr/cli/__init__.py": {
+    "loc": 0,
+    "lloc": 0,
+    "sloc": 0,
+    "comments": 0,
+    "multi": 0,
+    "blank": 0,
+    "single_comments": 0
+  },
+  "doctr/cli/main.py": {
+    "loc": 117,
+    "lloc": 53,
+    "sloc": 89,
+    "comments": 11,
+    "multi": 0,
+    "blank": 16,
+    "single_comments": 12
+  },
+  "doctr/contrib/__init__.py": {
+    "loc": 1,
+    "lloc": 1,
+    "sloc": 1,
+    "comments": 0,
+    "multi": 0,
+    "blank": 0,
+    "single_comments": 0
+  },
+  "doctr/contrib/artefacts.py": {
+    "loc": 129,
+    "lloc": 63,
+    "sloc": 78,
+    "comments": 7,
+    "multi": 23,
+    "blank": 22,
+    "single_comments": 6
+  },
+  "doctr/contrib/base.py": {
+    "loc": 96,
+    "lloc": 37,
+    "sloc": 30,
+    "comments": 4,
+    "multi": 39,
+    "blank": 24,
+    "single_comments": 3
+  },
+  "doctr/datasets/__init__.py": {
+    "loc": 23,
+    "lloc": 23,
+    "sloc": 23,
+    "comments": 0,
+    "multi": 0,
+    "blank": 0,
+    "single_comments": 0
+  },
+  "doctr/datasets/coco_text.py": {
+    "loc": 141,
+    "lloc": 55,
+    "sloc": 83,
+    "comments": 13,
+    "multi": 23,
+    "blank": 24,
+    "single_comments": 11
+  },
+  "doctr/datasets/cord.py": {
+    "loc": 133,
+    "lloc": 55,
+    "sloc": 92,
+    "comments": 7,
+    "multi": 15,
+    "blank": 19,
+    "single_comments": 7
+  },
+  "doctr/datasets/detection.py": {
+    "loc": 96,
+    "lloc": 44,
+    "sloc": 51,
+    "comments": 5,
+    "multi": 21,
+    "blank": 19,
+    "single_comments": 5
+  },
+  "doctr/datasets/doc_artefacts.py": {
+    "loc": 82,
+    "lloc": 38,
+    "sloc": 46,
+    "comments": 8,
+    "multi": 13,
+    "blank": 15,
+    "single_comments": 8
+  },
+  "doctr/datasets/funsd.py": {
+    "loc": 124,
+    "lloc": 46,
+    "sloc": 81,
+    "comments": 9,
+    "multi": 15,
+    "blank": 20,
+    "single_comments": 8
+  },
+  "doctr/datasets/ic03.py": {
+    "loc": 136,
+    "lloc": 48,
+    "sloc": 91,
+    "comments": 14,
+    "multi": 15,
+    "blank": 21,
+    "single_comments": 9
+  },
+  "doctr/datasets/ic13.py": {
+    "loc": 110,
+    "lloc": 41,
+    "sloc": 66,
+    "comments": 6,
+    "multi": 21,
+    "blank": 17,
+    "single_comments": 6
+  },
+  "doctr/datasets/iiit5k.py": {
+    "loc": 118,
+    "lloc": 44,
+    "sloc": 72,
+    "comments": 8,
+    "multi": 17,
+    "blank": 21,
+    "single_comments": 8
+  },
+  "doctr/datasets/iiithws.py": {
+    "loc": 76,
+    "lloc": 27,
+    "sloc": 32,
+    "comments": 5,
+    "multi": 22,
+    "blank": 17,
+    "single_comments": 5
+  },
+  "doctr/datasets/imgur5k.py": {
+    "loc": 166,
+    "lloc": 75,
+    "sloc": 101,
+    "comments": 13,
+    "multi": 26,
+    "blank": 26,
+    "single_comments": 13
+  },
+  "doctr/datasets/layout.py": {
+    "loc": 123,
+    "lloc": 46,
+    "sloc": 71,
+    "comments": 4,
+    "multi": 24,
+    "blank": 24,
+    "single_comments": 4
+  },
+  "doctr/datasets/mjsynth.py": {
+    "loc": 109,
+    "lloc": 27,
+    "sloc": 65,
+    "comments": 5,
+    "multi": 21,
+    "blank": 18,
+    "single_comments": 5
+  },
+  "doctr/datasets/ocr.py": {
+    "loc": 71,
+    "lloc": 30,
+    "sloc": 35,
+    "comments": 10,
+    "multi": 12,
+    "blank": 15,
+    "single_comments": 9
+  },
+  "doctr/datasets/orientation.py": {
+    "loc": 40,
+    "lloc": 11,
+    "sloc": 16,
+    "comments": 4,
+    "multi": 9,
+    "blank": 11,
+    "single_comments": 4
+  },
+  "doctr/datasets/recognition.py": {
+    "loc": 56,
+    "lloc": 23,
+    "sloc": 26,
+    "comments": 6,
+    "multi": 11,
+    "blank": 13,
+    "single_comments": 6
+  },
+  "doctr/datasets/sroie.py": {
+    "loc": 115,
+    "lloc": 47,
+    "sloc": 72,
+    "comments": 7,
+    "multi": 15,
+    "blank": 21,
+    "single_comments": 7
+  },
+  "doctr/datasets/svhn.py": {
+    "loc": 143,
+    "lloc": 57,
+    "sloc": 95,
+    "comments": 10,
+    "multi": 15,
+    "blank": 23,
+    "single_comments": 10
+  },
+  "doctr/datasets/svt.py": {
+    "loc": 127,
+    "lloc": 46,
+    "sloc": 83,
+    "comments": 13,
+    "multi": 15,
+    "blank": 21,
+    "single_comments": 8
+  },
+  "doctr/datasets/synthtext.py": {
+    "loc": 151,
+    "lloc": 70,
+    "sloc": 100,
+    "comments": 10,
+    "multi": 16,
+    "blank": 25,
+    "single_comments": 10
+  },
+  "doctr/datasets/utils.py": {
+    "loc": 228,
+    "lloc": 101,
+    "sloc": 119,
+    "comments": 18,
+    "multi": 55,
+    "blank": 42,
+    "single_comments": 12
+  },
+  "doctr/datasets/vocabs.py": {
+    "loc": 1138,
+    "lloc": 113,
+    "sloc": 986,
+    "comments": 395,
+    "multi": 0,
+    "blank": 114,
+    "single_comments": 38
+  },
+  "doctr/datasets/wildreceipt.py": {
+    "loc": 128,
+    "lloc": 54,
+    "sloc": 79,
+    "comments": 7,
+    "multi": 25,
+    "blank": 17,
+    "single_comments": 7
+  },
+  "doctr/datasets/datasets/__init__.py": {
+    "loc": 1,
+    "lloc": 1,
+    "sloc": 1,
+    "comments": 0,
+    "multi": 0,
+    "blank": 0,
+    "single_comments": 0
+  },
+  "doctr/datasets/datasets/base.py": {
+    "loc": 120,
+    "lloc": 57,
+    "sloc": 74,
+    "comments": 7,
+    "multi": 11,
+    "blank": 28,
+    "single_comments": 7
+  },
+  "doctr/datasets/datasets/pytorch.py": {
+    "loc": 69,
+    "lloc": 36,
+    "sloc": 45,
+    "comments": 6,
+    "multi": 0,
+    "blank": 18,
+    "single_comments": 6
+  },
+  "doctr/datasets/generator/__init__.py": {
+    "loc": 1,
+    "lloc": 1,
+    "sloc": 1,
+    "comments": 0,
+    "multi": 0,
+    "blank": 0,
+    "single_comments": 0
+  },
+  "doctr/datasets/generator/base.py": {
+    "loc": 155,
+    "lloc": 83,
+    "sloc": 110,
+    "comments": 14,
+    "multi": 10,
+    "blank": 25,
+    "single_comments": 10
+  },
+  "doctr/datasets/generator/pytorch.py": {
+    "loc": 51,
+    "lloc": 9,
+    "sloc": 7,
+    "comments": 3,
+    "multi": 28,
+    "blank": 13,
+    "single_comments": 3
+  },
+  "doctr/io/__init__.py": {
+    "loc": 5,
+    "lloc": 5,
+    "sloc": 5,
+    "comments": 0,
+    "multi": 0,
+    "blank": 0,
+    "single_comments": 0
+  },
+  "doctr/io/elements.py": {
+    "loc": 723,
+    "lloc": 378,
+    "sloc": 460,
+    "comments": 27,
+    "multi": 117,
+    "blank": 113,
+    "single_comments": 33
+  },
+  "doctr/io/html.py": {
+    "loc": 26,
+    "lloc": 6,
+    "sloc": 5,
+    "comments": 3,
+    "multi": 9,
+    "blank": 9,
+    "single_comments": 3
+  },
+  "doctr/io/pdf.py": {
+    "loc": 43,
+    "lloc": 12,
+    "sloc": 17,
+    "comments": 4,
+    "multi": 12,
+    "blank": 10,
+    "single_comments": 4
+  },
+  "doctr/io/reader.py": {
+    "loc": 79,
+    "lloc": 27,
+    "sloc": 27,
+    "comments": 3,
+    "multi": 27,
+    "blank": 21,
+    "single_comments": 4
+  },
+  "doctr/io/image/__init__.py": {
+    "loc": 2,
+    "lloc": 2,
+    "sloc": 2,
+    "comments": 0,
+    "multi": 0,
+    "blank": 0,
+    "single_comments": 0
+  },
+  "doctr/io/image/base.py": {
+    "loc": 53,
+    "lloc": 25,
+    "sloc": 26,
+    "comments": 6,
+    "multi": 10,
+    "blank": 11,
+    "single_comments": 6
+  },
+  "doctr/io/image/pytorch.py": {
+    "loc": 98,
+    "lloc": 42,
+    "sloc": 36,
+    "comments": 6,
+    "multi": 28,
+    "blank": 28,
+    "single_comments": 6
+  },
+  "doctr/models/__init__.py": {
+    "loc": 6,
+    "lloc": 6,
+    "sloc": 6,
+    "comments": 0,
+    "multi": 0,
+    "blank": 0,
+    "single_comments": 0
+  },
+  "doctr/models/_utils.py": {
+    "loc": 230,
+    "lloc": 96,
+    "sloc": 123,
+    "comments": 30,
+    "multi": 41,
+    "blank": 41,
+    "single_comments": 25
+  },
+  "doctr/models/builder.py": {
+    "loc": 495,
+    "lloc": 156,
+    "sloc": 301,
+    "comments": 39,
+    "multi": 98,
+    "blank": 66,
+    "single_comments": 30
+  },
+  "doctr/models/core.py": {
+    "loc": 19,
+    "lloc": 8,
+    "sloc": 7,
+    "comments": 3,
+    "multi": 0,
+    "blank": 8,
+    "single_comments": 4
+  },
+  "doctr/models/zoo.py": {
+    "loc": 237,
+    "lloc": 20,
+    "sloc": 144,
+    "comments": 7,
+    "multi": 64,
+    "blank": 22,
+    "single_comments": 7
+  },
+  "doctr/models/classification/__init__.py": {
+    "loc": 9,
+    "lloc": 9,
+    "sloc": 9,
+    "comments": 0,
+    "multi": 0,
+    "blank": 0,
+    "single_comments": 0
+  },
+  "doctr/models/classification/zoo.py": {
+    "loc": 116,
+    "lloc": 35,
+    "sloc": 59,
+    "comments": 6,
+    "multi": 28,
+    "blank": 23,
+    "single_comments": 6
+  },
+  "doctr/models/classification/magc_resnet/__init__.py": {
+    "loc": 1,
+    "lloc": 1,
+    "sloc": 1,
+    "comments": 0,
+    "multi": 0,
+    "blank": 0,
+    "single_comments": 0
+  },
+  "doctr/models/classification/magc_resnet/pytorch.py": {
+    "loc": 173,
+    "lloc": 52,
+    "sloc": 100,
+    "comments": 17,
+    "multi": 23,
+    "blank": 34,
+    "single_comments": 16
+  },
+  "doctr/models/classification/mobilenet/__init__.py": {
+    "loc": 1,
+    "lloc": 1,
+    "sloc": 1,
+    "comments": 0,
+    "multi": 0,
+    "blank": 0,
+    "single_comments": 0
+  },
+  "doctr/models/classification/mobilenet/pytorch.py": {
+    "loc": 280,
+    "lloc": 54,
+    "sloc": 132,
+    "comments": 11,
+    "multi": 89,
+    "blank": 49,
+    "single_comments": 10
+  },
+  "doctr/models/classification/predictor/__init__.py": {
+    "loc": 1,
+    "lloc": 1,
+    "sloc": 1,
+    "comments": 0,
+    "multi": 0,
+    "blank": 0,
+    "single_comments": 0
+  },
+  "doctr/models/classification/predictor/pytorch.py": {
+    "loc": 68,
+    "lloc": 30,
+    "sloc": 40,
+    "comments": 9,
+    "multi": 6,
+    "blank": 15,
+    "single_comments": 7
+  },
+  "doctr/models/classification/resnet/__init__.py": {
+    "loc": 1,
+    "lloc": 1,
+    "sloc": 1,
+    "comments": 0,
+    "multi": 0,
+    "blank": 0,
+    "single_comments": 0
+  },
+  "doctr/models/classification/resnet/pytorch.py": {
+    "loc": 379,
+    "lloc": 106,
+    "sloc": 213,
+    "comments": 14,
+    "multi": 89,
+    "blank": 63,
+    "single_comments": 14
+  },
+  "doctr/models/classification/textnet/__init__.py": {
+    "loc": 1,
+    "lloc": 1,
+    "sloc": 1,
+    "comments": 0,
+    "multi": 0,
+    "blank": 0,
+    "single_comments": 0
+  },
+  "doctr/models/classification/textnet/pytorch.py": {
+    "loc": 277,
+    "lloc": 52,
+    "sloc": 176,
+    "comments": 8,
+    "multi": 56,
+    "blank": 38,
+    "single_comments": 7
+  },
+  "doctr/models/classification/vgg/__init__.py": {
+    "loc": 1,
+    "lloc": 1,
+    "sloc": 1,
+    "comments": 0,
+    "multi": 0,
+    "blank": 0,
+    "single_comments": 0
+  },
+  "doctr/models/classification/vgg/pytorch.py": {
+    "loc": 108,
+    "lloc": 35,
+    "sloc": 54,
+    "comments": 13,
+    "multi": 19,
+    "blank": 23,
+    "single_comments": 12
+  },
+  "doctr/models/classification/vip/__init__.py": {
+    "loc": 1,
+    "lloc": 1,
+    "sloc": 1,
+    "comments": 0,
+    "multi": 0,
+    "blank": 0,
+    "single_comments": 0
+  },
+  "doctr/models/classification/vip/pytorch.py": {
+    "loc": 505,
+    "lloc": 128,
+    "sloc": 302,
+    "comments": 29,
+    "multi": 111,
+    "blank": 65,
+    "single_comments": 27
+  },
+  "doctr/models/classification/vip/layers/__init__.py": {
+    "loc": 1,
+    "lloc": 1,
+    "sloc": 1,
+    "comments": 0,
+    "multi": 0,
+    "blank": 0,
+    "single_comments": 0
+  },
+  "doctr/models/classification/vip/layers/pytorch.py": {
+    "loc": 615,
+    "lloc": 226,
+    "sloc": 292,
+    "comments": 12,
+    "multi": 195,
+    "blank": 117,
+    "single_comments": 11
+  },
+  "doctr/models/classification/vit/__init__.py": {
+    "loc": 1,
+    "lloc": 1,
+    "sloc": 1,
+    "comments": 0,
+    "multi": 0,
+    "blank": 0,
+    "single_comments": 0
+  },
+  "doctr/models/classification/vit/pytorch.py": {
+    "loc": 198,
+    "lloc": 51,
+    "sloc": 100,
+    "comments": 8,
+    "multi": 53,
+    "blank": 37,
+    "single_comments": 8
+  },
+  "doctr/models/classification/vit_det/__init__.py": {
+    "loc": 1,
+    "lloc": 1,
+    "sloc": 1,
+    "comments": 0,
+    "multi": 0,
+    "blank": 0,
+    "single_comments": 0
+  },
+  "doctr/models/classification/vit_det/pytorch.py": {
+    "loc": 346,
+    "lloc": 126,
+    "sloc": 197,
+    "comments": 14,
+    "multi": 68,
+    "blank": 68,
+    "single_comments": 13
+  },
+  "doctr/models/classification/vit_det/layers/__init__.py": {
+    "loc": 1,
+    "lloc": 1,
+    "sloc": 1,
+    "comments": 0,
+    "multi": 0,
+    "blank": 0,
+    "single_comments": 0
+  },
+  "doctr/models/classification/vit_det/layers/pytorch.py": {
+    "loc": 215,
+    "lloc": 88,
+    "sloc": 121,
+    "comments": 14,
+    "multi": 34,
+    "blank": 49,
+    "single_comments": 11
+  },
+  "doctr/models/detection/__init__.py": {
+    "loc": 4,
+    "lloc": 4,
+    "sloc": 4,
+    "comments": 0,
+    "multi": 0,
+    "blank": 0,
+    "single_comments": 0
+  },
+  "doctr/models/detection/core.py": {
+    "loc": 95,
+    "lloc": 44,
+    "sloc": 49,
+    "comments": 4,
+    "multi": 21,
+    "blank": 21,
+    "single_comments": 4
+  },
+  "doctr/models/detection/zoo.py": {
+    "loc": 106,
+    "lloc": 34,
+    "sloc": 64,
+    "comments": 7,
+    "multi": 18,
+    "blank": 19,
+    "single_comments": 5
+  },
+  "doctr/models/detection/_utils/__init__.py": {
+    "loc": 2,
+    "lloc": 2,
+    "sloc": 2,
+    "comments": 0,
+    "multi": 0,
+    "blank": 0,
+    "single_comments": 0
+  },
+  "doctr/models/detection/_utils/base.py": {
+    "loc": 63,
+    "lloc": 43,
+    "sloc": 39,
+    "comments": 6,
+    "multi": 10,
+    "blank": 8,
+    "single_comments": 6
+  },
+  "doctr/models/detection/_utils/pytorch.py": {
+    "loc": 39,
+    "lloc": 11,
+    "sloc": 9,
+    "comments": 3,
+    "multi": 14,
+    "blank": 13,
+    "single_comments": 3
+  },
+  "doctr/models/detection/differentiable_binarization/__init__.py": {
+    "loc": 1,
+    "lloc": 1,
+    "sloc": 1,
+    "comments": 0,
+    "multi": 0,
+    "blank": 0,
+    "single_comments": 0
+  },
+  "doctr/models/detection/differentiable_binarization/base.py": {
+    "loc": 359,
+    "lloc": 220,
+    "sloc": 228,
+    "comments": 36,
+    "multi": 47,
+    "blank": 54,
+    "single_comments": 30
+  },
+  "doctr/models/detection/differentiable_binarization/pytorch.py": {
+    "loc": 441,
+    "lloc": 150,
+    "sloc": 279,
+    "comments": 27,
+    "multi": 69,
+    "blank": 69,
+    "single_comments": 24
+  },
+  "doctr/models/detection/fast/__init__.py": {
+    "loc": 1,
+    "lloc": 1,
+    "sloc": 1,
+    "comments": 0,
+    "multi": 0,
+    "blank": 0,
+    "single_comments": 0
+  },
+  "doctr/models/detection/fast/base.py": {
+    "loc": 239,
+    "lloc": 149,
+    "sloc": 149,
+    "comments": 26,
+    "multi": 32,
+    "blank": 37,
+    "single_comments": 21
+  },
+  "doctr/models/detection/fast/pytorch.py": {
+    "loc": 444,
+    "lloc": 177,
+    "sloc": 260,
+    "comments": 32,
+    "multi": 83,
+    "blank": 79,
+    "single_comments": 22
+  },
+  "doctr/models/detection/linknet/__init__.py": {
+    "loc": 1,
+    "lloc": 1,
+    "sloc": 1,
+    "comments": 0,
+    "multi": 0,
+    "blank": 0,
+    "single_comments": 0
+  },
+  "doctr/models/detection/linknet/base.py": {
+    "loc": 239,
+    "lloc": 146,
+    "sloc": 147,
+    "comments": 25,
+    "multi": 34,
+    "blank": 38,
+    "single_comments": 20
+  },
+  "doctr/models/detection/linknet/pytorch.py": {
+    "loc": 386,
+    "lloc": 134,
+    "sloc": 235,
+    "comments": 21,
+    "multi": 67,
+    "blank": 63,
+    "single_comments": 21
+  },
+  "doctr/models/detection/predictor/__init__.py": {
+    "loc": 1,
+    "lloc": 1,
+    "sloc": 1,
+    "comments": 0,
+    "multi": 0,
+    "blank": 0,
+    "single_comments": 0
+  },
+  "doctr/models/detection/predictor/pytorch.py": {
+    "loc": 74,
+    "lloc": 30,
+    "sloc": 50,
+    "comments": 8,
+    "multi": 5,
+    "blank": 13,
+    "single_comments": 6
+  },
+  "doctr/models/factory/__init__.py": {
+    "loc": 1,
+    "lloc": 1,
+    "sloc": 1,
+    "comments": 0,
+    "multi": 0,
+    "blank": 0,
+    "single_comments": 0
+  },
+  "doctr/models/factory/hub.py": {
+    "loc": 228,
+    "lloc": 78,
+    "sloc": 136,
+    "comments": 16,
+    "multi": 28,
+    "blank": 49,
+    "single_comments": 15
+  },
+  "doctr/models/kie_predictor/__init__.py": {
+    "loc": 1,
+    "lloc": 1,
+    "sloc": 1,
+    "comments": 0,
+    "multi": 0,
+    "blank": 0,
+    "single_comments": 0
+  },
+  "doctr/models/kie_predictor/base.py": {
+    "loc": 52,
+    "lloc": 17,
+    "sloc": 23,
+    "comments": 4,
+    "multi": 13,
+    "blank": 12,
+    "single_comments": 4
+  },
+  "doctr/models/kie_predictor/pytorch.py": {
+    "loc": 185,
+    "lloc": 95,
+    "sloc": 131,
+    "comments": 18,
+    "multi": 15,
+    "blank": 26,
+    "single_comments": 13
+  },
+  "doctr/models/layout/__init__.py": {
+    "loc": 2,
+    "lloc": 2,
+    "sloc": 2,
+    "comments": 0,
+    "multi": 0,
+    "blank": 0,
+    "single_comments": 0
+  },
+  "doctr/models/layout/zoo.py": {
+    "loc": 88,
+    "lloc": 29,
+    "sloc": 48,
+    "comments": 4,
+    "multi": 18,
+    "blank": 18,
+    "single_comments": 4
+  },
+  "doctr/models/layout/lw_detr/__init__.py": {
+    "loc": 1,
+    "lloc": 1,
+    "sloc": 1,
+    "comments": 0,
+    "multi": 0,
+    "blank": 0,
+    "single_comments": 0
+  },
+  "doctr/models/layout/lw_detr/base.py": {
+    "loc": 309,
+    "lloc": 156,
+    "sloc": 179,
+    "comments": 16,
+    "multi": 45,
+    "blank": 72,
+    "single_comments": 13
+  },
+  "doctr/models/layout/lw_detr/pytorch.py": {
+    "loc": 840,
+    "lloc": 363,
+    "sloc": 514,
+    "comments": 58,
+    "multi": 131,
+    "blank": 147,
+    "single_comments": 48
+  },
+  "doctr/models/layout/lw_detr/layers/__init__.py": {
+    "loc": 1,
+    "lloc": 1,
+    "sloc": 1,
+    "comments": 0,
+    "multi": 0,
+    "blank": 0,
+    "single_comments": 0
+  },
+  "doctr/models/layout/lw_detr/layers/pytorch.py": {
+    "loc": 784,
+    "lloc": 307,
+    "sloc": 490,
+    "comments": 51,
+    "multi": 125,
+    "blank": 124,
+    "single_comments": 45
+  },
+  "doctr/models/layout/predictor/__init__.py": {
+    "loc": 1,
+    "lloc": 1,
+    "sloc": 1,
+    "comments": 0,
+    "multi": 0,
+    "blank": 0,
+    "single_comments": 0
+  },
+  "doctr/models/layout/predictor/pytorch.py": {
+    "loc": 82,
+    "lloc": 33,
+    "sloc": 56,
+    "comments": 12,
+    "multi": 5,
+    "blank": 13,
+    "single_comments": 8
+  },
+  "doctr/models/modules/__init__.py": {
+    "loc": 3,
+    "lloc": 3,
+    "sloc": 3,
+    "comments": 0,
+    "multi": 0,
+    "blank": 0,
+    "single_comments": 0
+  },
+  "doctr/models/modules/layers/__init__.py": {
+    "loc": 1,
+    "lloc": 1,
+    "sloc": 1,
+    "comments": 0,
+    "multi": 0,
+    "blank": 0,
+    "single_comments": 0
+  },
+  "doctr/models/modules/layers/pytorch.py": {
+    "loc": 231,
+    "lloc": 135,
+    "sloc": 175,
+    "comments": 22,
+    "multi": 12,
+    "blank": 36,
+    "single_comments": 8
+  },
+  "doctr/models/modules/transformer/__init__.py": {
+    "loc": 1,
+    "lloc": 1,
+    "sloc": 1,
+    "comments": 0,
+    "multi": 0,
+    "blank": 0,
+    "single_comments": 0
+  },
+  "doctr/models/modules/transformer/pytorch.py": {
+    "loc": 201,
+    "lloc": 97,
+    "sloc": 133,
+    "comments": 15,
+    "multi": 6,
+    "blank": 45,
+    "single_comments": 17
+  },
+  "doctr/models/modules/vision_transformer/__init__.py": {
+    "loc": 1,
+    "lloc": 1,
+    "sloc": 1,
+    "comments": 0,
+    "multi": 0,
+    "blank": 0,
+    "single_comments": 0
+  },
+  "doctr/models/modules/vision_transformer/pytorch.py": {
+    "loc": 83,
+    "lloc": 49,
+    "sloc": 51,
+    "comments": 11,
+    "multi": 7,
+    "blank": 16,
+    "single_comments": 9
+  },
+  "doctr/models/predictor/__init__.py": {
+    "loc": 1,
+    "lloc": 1,
+    "sloc": 1,
+    "comments": 0,
+    "multi": 0,
+    "blank": 0,
+    "single_comments": 0
+  },
+  "doctr/models/predictor/base.py": {
+    "loc": 194,
+    "lloc": 77,
+    "sloc": 146,
+    "comments": 12,
+    "multi": 17,
+    "blank": 23,
+    "single_comments": 8
+  },
+  "doctr/models/predictor/pytorch.py": {
+    "loc": 155,
+    "lloc": 66,
+    "sloc": 104,
+    "comments": 13,
+    "multi": 15,
+    "blank": 23,
+    "single_comments": 13
+  },
+  "doctr/models/preprocessor/__init__.py": {
+    "loc": 1,
+    "lloc": 1,
+    "sloc": 1,
+    "comments": 0,
+    "multi": 0,
+    "blank": 0,
+    "single_comments": 0
+  },
+  "doctr/models/preprocessor/pytorch.py": {
+    "loc": 170,
+    "lloc": 86,
+    "sloc": 108,
+    "comments": 12,
+    "multi": 21,
+    "blank": 29,
+    "single_comments": 12
+  },
+  "doctr/models/recognition/__init__.py": {
+    "loc": 7,
+    "lloc": 7,
+    "sloc": 7,
+    "comments": 0,
+    "multi": 0,
+    "blank": 0,
+    "single_comments": 0
+  },
+  "doctr/models/recognition/core.py": {
+    "loc": 54,
+    "lloc": 22,
+    "sloc": 23,
+    "comments": 3,
+    "multi": 11,
+    "blank": 16,
+    "single_comments": 4
+  },
+  "doctr/models/recognition/utils.py": {
+    "loc": 93,
+    "lloc": 41,
+    "sloc": 33,
+    "comments": 14,
+    "multi": 27,
+    "blank": 22,
+    "single_comments": 11
+  },
+  "doctr/models/recognition/zoo.py": {
+    "loc": 91,
+    "lloc": 29,
+    "sloc": 52,
+    "comments": 4,
+    "multi": 16,
+    "blank": 19,
+    "single_comments": 4
+  },
+  "doctr/models/recognition/crnn/__init__.py": {
+    "loc": 1,
+    "lloc": 1,
+    "sloc": 1,
+    "comments": 0,
+    "multi": 0,
+    "blank": 0,
+    "single_comments": 0
+  },
+  "doctr/models/recognition/crnn/pytorch.py": {
+    "loc": 340,
+    "lloc": 110,
+    "sloc": 177,
+    "comments": 20,
+    "multi": 80,
+    "blank": 65,
+    "single_comments": 18
+  },
+  "doctr/models/recognition/master/__init__.py": {
+    "loc": 1,
+    "lloc": 1,
+    "sloc": 1,
+    "comments": 0,
+    "multi": 0,
+    "blank": 0,
+    "single_comments": 0
+  },
+  "doctr/models/recognition/master/base.py": {
+    "loc": 54,
+    "lloc": 18,
+    "sloc": 27,
+    "comments": 3,
+    "multi": 11,
+    "blank": 13,
+    "single_comments": 3
+  },
+  "doctr/models/recognition/master/pytorch.py": {
+    "loc": 345,
+    "lloc": 133,
+    "sloc": 190,
+    "comments": 43,
+    "multi": 56,
+    "blank": 60,
+    "single_comments": 39
+  },
+  "doctr/models/recognition/parseq/__init__.py": {
+    "loc": 1,
+    "lloc": 1,
+    "sloc": 1,
+    "comments": 0,
+    "multi": 0,
+    "blank": 0,
+    "single_comments": 0
+  },
+  "doctr/models/recognition/parseq/base.py": {
+    "loc": 54,
+    "lloc": 18,
+    "sloc": 27,
+    "comments": 3,
+    "multi": 11,
+    "blank": 13,
+    "single_comments": 3
+  },
+  "doctr/models/recognition/parseq/pytorch.py": {
+    "loc": 500,
+    "lloc": 256,
+    "sloc": 322,
+    "comments": 65,
+    "multi": 51,
+    "blank": 81,
+    "single_comments": 46
+  },
+  "doctr/models/recognition/predictor/__init__.py": {
+    "loc": 1,
+    "lloc": 1,
+    "sloc": 1,
+    "comments": 0,
+    "multi": 0,
+    "blank": 0,
+    "single_comments": 0
+  },
+  "doctr/models/recognition/predictor/_utils.py": {
+    "loc": 136,
+    "lloc": 66,
+    "sloc": 67,
+    "comments": 9,
+    "multi": 32,
+    "blank": 29,
+    "single_comments": 8
+  },
+  "doctr/models/recognition/predictor/pytorch.py": {
+    "loc": 85,
+    "lloc": 38,
+    "sloc": 53,
+    "comments": 15,
+    "multi": 6,
+    "blank": 17,
+    "single_comments": 9
+  },
+  "doctr/models/recognition/sar/__init__.py": {
+    "loc": 1,
+    "lloc": 1,
+    "sloc": 1,
+    "comments": 0,
+    "multi": 0,
+    "blank": 0,
+    "single_comments": 0
+  },
+  "doctr/models/recognition/sar/pytorch.py": {
+    "loc": 410,
+    "lloc": 171,
+    "sloc": 244,
+    "comments": 53,
+    "multi": 52,
+    "blank": 68,
+    "single_comments": 46
+  },
+  "doctr/models/recognition/viptr/__init__.py": {
+    "loc": 1,
+    "lloc": 1,
+    "sloc": 1,
+    "comments": 0,
+    "multi": 0,
+    "blank": 0,
+    "single_comments": 0
+  },
+  "doctr/models/recognition/viptr/pytorch.py": {
+    "loc": 277,
+    "lloc": 102,
+    "sloc": 150,
+    "comments": 18,
+    "multi": 56,
+    "blank": 56,
+    "single_comments": 15
+  },
+  "doctr/models/recognition/vitstr/__init__.py": {
+    "loc": 1,
+    "lloc": 1,
+    "sloc": 1,
+    "comments": 0,
+    "multi": 0,
+    "blank": 0,
+    "single_comments": 0
+  },
+  "doctr/models/recognition/vitstr/base.py": {
+    "loc": 53,
+    "lloc": 18,
+    "sloc": 26,
+    "comments": 3,
+    "multi": 11,
+    "blank": 13,
+    "single_comments": 3
+  },
+  "doctr/models/recognition/vitstr/pytorch.py": {
+    "loc": 286,
+    "lloc": 101,
+    "sloc": 158,
+    "comments": 30,
+    "multi": 56,
+    "blank": 52,
+    "single_comments": 20
+  },
+  "doctr/models/utils/__init__.py": {
+    "loc": 1,
+    "lloc": 1,
+    "sloc": 1,
+    "comments": 0,
+    "multi": 0,
+    "blank": 0,
+    "single_comments": 0
+  },
+  "doctr/models/utils/pytorch.py": {
+    "loc": 460,
+    "lloc": 183,
+    "sloc": 257,
+    "comments": 22,
+    "multi": 108,
+    "blank": 75,
+    "single_comments": 20
+  },
+  "doctr/transforms/__init__.py": {
+    "loc": 1,
+    "lloc": 1,
+    "sloc": 1,
+    "comments": 0,
+    "multi": 0,
+    "blank": 0,
+    "single_comments": 0
+  },
+  "doctr/transforms/functional/__init__.py": {
+    "loc": 1,
+    "lloc": 1,
+    "sloc": 1,
+    "comments": 0,
+    "multi": 0,
+    "blank": 0,
+    "single_comments": 0
+  },
+  "doctr/transforms/functional/base.py": {
+    "loc": 197,
+    "lloc": 85,
+    "sloc": 125,
+    "comments": 29,
+    "multi": 24,
+    "blank": 27,
+    "single_comments": 21
+  },
+  "doctr/transforms/functional/pytorch.py": {
+    "loc": 137,
+    "lloc": 63,
+    "sloc": 65,
+    "comments": 16,
+    "multi": 32,
+    "blank": 29,
+    "single_comments": 11
+  },
+  "doctr/transforms/modules/__init__.py": {
+    "loc": 2,
+    "lloc": 2,
+    "sloc": 2,
+    "comments": 0,
+    "multi": 0,
+    "blank": 0,
+    "single_comments": 0
+  },
+  "doctr/transforms/modules/base.py": {
+    "loc": 391,
+    "lloc": 190,
+    "sloc": 199,
+    "comments": 7,
+    "multi": 79,
+    "blank": 106,
+    "single_comments": 7
+  },
+  "doctr/transforms/modules/pytorch.py": {
+    "loc": 444,
+    "lloc": 205,
+    "sloc": 277,
+    "comments": 20,
+    "multi": 71,
+    "blank": 77,
+    "single_comments": 19
+  },
+  "doctr/utils/__init__.py": {
+    "loc": 4,
+    "lloc": 4,
+    "sloc": 4,
+    "comments": 0,
+    "multi": 0,
+    "blank": 0,
+    "single_comments": 0
+  },
+  "doctr/utils/common_types.py": {
+    "loc": 37,
+    "lloc": 23,
+    "sloc": 23,
+    "comments": 3,
+    "multi": 0,
+    "blank": 10,
+    "single_comments": 4
+  },
+  "doctr/utils/data.py": {
+    "loc": 121,
+    "lloc": 62,
+    "sloc": 72,
+    "comments": 11,
+    "multi": 14,
+    "blank": 24,
+    "single_comments": 11
+  },
+  "doctr/utils/fonts.py": {
+    "loc": 38,
+    "lloc": 15,
+    "sloc": 18,
+    "comments": 7,
+    "multi": 7,
+    "blank": 9,
+    "single_comments": 4
+  },
+  "doctr/utils/geometry.py": {
+    "loc": 581,
+    "lloc": 256,
+    "sloc": 290,
+    "comments": 57,
+    "multi": 133,
+    "blank": 113,
+    "single_comments": 45
+  },
+  "doctr/utils/metrics.py": {
+    "loc": 802,
+    "lloc": 308,
+    "sloc": 359,
+    "comments": 32,
+    "multi": 243,
+    "blank": 168,
+    "single_comments": 32
+  },
+  "doctr/utils/multithreading.py": {
+    "loc": 48,
+    "lloc": 17,
+    "sloc": 15,
+    "comments": 8,
+    "multi": 15,
+    "blank": 11,
+    "single_comments": 7
+  },
+  "doctr/utils/reconstitution.py": {
+    "loc": 208,
+    "lloc": 88,
+    "sloc": 139,
+    "comments": 22,
+    "multi": 22,
+    "blank": 31,
+    "single_comments": 16
+  },
+  "doctr/utils/repr.py": {
+    "loc": 63,
+    "lloc": 43,
+    "sloc": 41,
+    "comments": 8,
+    "multi": 0,
+    "blank": 13,
+    "single_comments": 9
+  },
+  "doctr/utils/visualization.py": {
+    "loc": 423,
+    "lloc": 162,
+    "sloc": 256,
+    "comments": 27,
+    "multi": 93,
+    "blank": 53,
+    "single_comments": 21
+  }
+}

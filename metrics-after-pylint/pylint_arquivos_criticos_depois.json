@@ -1,0 +1,924 @@
+[
+  {
+    "arquivo": "doctr/utils/metrics.py",
+    "convention": 41,
+    "total": 201,
+    "refactor": 151,
+    "warning": 7,
+    "error": 2
+  },
+  {
+    "arquivo": "doctr/models/layout/lw_detr/pytorch.py",
+    "convention": 43,
+    "total": 83,
+    "refactor": 18,
+    "warning": 15,
+    "error": 7
+  },
+  {
+    "arquivo": "doctr/io/elements.py",
+    "convention": 47,
+    "total": 59,
+    "warning": 2,
+    "refactor": 10
+  },
+  {
+    "arquivo": "doctr/models/layout/lw_detr/layers/pytorch.py",
+    "convention": 36,
+    "total": 51,
+    "refactor": 13,
+    "warning": 2
+  },
+  {
+    "arquivo": "doctr/models/recognition/parseq/pytorch.py",
+    "convention": 40,
+    "total": 47,
+    "error": 1,
+    "refactor": 5,
+    "warning": 1
+  },
+  {
+    "arquivo": "doctr/models/detection/differentiable_binarization/base.py",
+    "convention": 15,
+    "total": 43,
+    "error": 22,
+    "refactor": 6
+  },
+  {
+    "arquivo": "doctr/transforms/modules/pytorch.py",
+    "convention": 21,
+    "total": 38,
+    "refactor": 7,
+    "warning": 10
+  },
+  {
+    "arquivo": "doctr/models/detection/fast/pytorch.py",
+    "convention": 22,
+    "total": 35,
+    "error": 2,
+    "refactor": 7,
+    "warning": 4
+  },
+  {
+    "arquivo": "doctr/utils/geometry.py",
+    "convention": 21,
+    "total": 34,
+    "refactor": 2,
+    "warning": 1,
+    "error": 10
+  },
+  {
+    "arquivo": "doctr/models/modules/layers/pytorch.py",
+    "convention": 26,
+    "total": 33,
+    "refactor": 5,
+    "warning": 2
+  },
+  {
+    "arquivo": "doctr/utils/visualization.py",
+    "convention": 14,
+    "total": 32,
+    "refactor": 15,
+    "warning": 2,
+    "error": 1
+  },
+  {
+    "arquivo": "doctr/models/detection/linknet/pytorch.py",
+    "convention": 21,
+    "total": 31,
+    "error": 2,
+    "refactor": 6,
+    "warning": 2
+  },
+  {
+    "arquivo": "doctr/models/recognition/sar/pytorch.py",
+    "convention": 21,
+    "total": 31,
+    "error": 2,
+    "refactor": 8
+  },
+  {
+    "arquivo": "doctr/models/classification/vip/layers/pytorch.py",
+    "convention": 16,
+    "total": 30,
+    "refactor": 9,
+    "warning": 5
+  },
+  {
+    "arquivo": "doctr/models/detection/fast/base.py",
+    "convention": 8,
+    "total": 30,
+    "error": 19,
+    "refactor": 3
+  },
+  {
+    "arquivo": "doctr/models/detection/linknet/base.py",
+    "convention": 8,
+    "total": 29,
+    "error": 18,
+    "refactor": 3
+  },
+  {
+    "arquivo": "doctr/models/detection/differentiable_binarization/pytorch.py",
+    "convention": 13,
+    "total": 28,
+    "error": 5,
+    "refactor": 9,
+    "warning": 1
+  },
+  {
+    "arquivo": "doctr/models/kie_predictor/pytorch.py",
+    "convention": 24,
+    "total": 28,
+    "refactor": 3,
+    "warning": 1
+  },
+  {
+    "arquivo": "doctr/models/builder.py",
+    "convention": 22,
+    "total": 27,
+    "refactor": 5
+  },
+  {
+    "arquivo": "doctr/models/_utils.py",
+    "convention": 8,
+    "total": 27,
+    "error": 15,
+    "refactor": 4
+  },
+  {
+    "arquivo": "doctr/models/classification/vit_det/pytorch.py",
+    "convention": 22,
+    "total": 27,
+    "warning": 2,
+    "refactor": 3
+  },
+  {
+    "arquivo": "doctr/datasets/imgur5k.py",
+    "convention": 15,
+    "total": 25,
+    "refactor": 6,
+    "warning": 3,
+    "error": 1
+  },
+  {
+    "arquivo": "doctr/models/classification/vip/pytorch.py",
+    "convention": 6,
+    "total": 22,
+    "refactor": 12,
+    "warning": 4
+  },
+  {
+    "arquivo": "doctr/models/modules/transformer/pytorch.py",
+    "convention": 12,
+    "total": 21,
+    "refactor": 7,
+    "warning": 2
+  },
+  {
+    "arquivo": "doctr/datasets/coco_text.py",
+    "convention": 10,
+    "total": 19,
+    "refactor": 8,
+    "warning": 1
+  },
+  {
+    "arquivo": "doctr/models/zoo.py",
+    "convention": 11,
+    "total": 19,
+    "refactor": 8
+  },
+  {
+    "arquivo": "doctr/models/classification/vit_det/layers/pytorch.py",
+    "convention": 13,
+    "total": 19,
+    "refactor": 5,
+    "error": 1
+  },
+  {
+    "arquivo": "doctr/models/predictor/pytorch.py",
+    "convention": 16,
+    "total": 19,
+    "refactor": 3
+  },
+  {
+    "arquivo": "doctr/models/recognition/crnn/pytorch.py",
+    "convention": 16,
+    "total": 19,
+    "refactor": 3
+  },
+  {
+    "arquivo": "doctr/models/recognition/master/pytorch.py",
+    "convention": 11,
+    "total": 18,
+    "error": 1,
+    "refactor": 6
+  },
+  {
+    "arquivo": "doctr/models/recognition/viptr/pytorch.py",
+    "convention": 11,
+    "total": 18,
+    "refactor": 5,
+    "error": 1,
+    "warning": 1
+  },
+  {
+    "arquivo": "doctr/models/recognition/vitstr/pytorch.py",
+    "convention": 13,
+    "total": 18,
+    "error": 1,
+    "refactor": 3,
+    "warning": 1
+  },
+  {
+    "arquivo": "doctr/models/classification/resnet/pytorch.py",
+    "convention": 12,
+    "total": 17,
+    "refactor": 5
+  },
+  {
+    "arquivo": "doctr/datasets/synthtext.py",
+    "convention": 11,
+    "total": 16,
+    "refactor": 3,
+    "warning": 2
+  },
+  {
+    "arquivo": "doctr/models/layout/lw_detr/base.py",
+    "convention": 9,
+    "total": 16,
+    "error": 4,
+    "refactor": 3
+  },
+  {
+    "arquivo": "doctr/models/modules/vision_transformer/pytorch.py",
+    "convention": 14,
+    "total": 16,
+    "refactor": 1,
+    "warning": 1
+  },
+  {
+    "arquivo": "doctr/cli/main.py",
+    "convention": 6,
+    "total": 15,
+    "warning": 9
+  },
+  {
+    "arquivo": "doctr/models/predictor/base.py",
+    "convention": 13,
+    "total": 15,
+    "refactor": 2
+  },
+  {
+    "arquivo": "doctr/transforms/functional/base.py",
+    "convention": 11,
+    "total": 15,
+    "refactor": 2,
+    "error": 2
+  },
+  {
+    "arquivo": "doctr/contrib/artefacts.py",
+    "convention": 9,
+    "total": 14,
+    "refactor": 3,
+    "error": 2
+  },
+  {
+    "arquivo": "doctr/datasets/vocabs.py",
+    "convention": 14,
+    "total": 14
+  },
+  {
+    "arquivo": "doctr/models/classification/mobilenet/pytorch.py",
+    "convention": 13,
+    "total": 14,
+    "error": 1
+  },
+  {
+    "arquivo": "doctr/models/utils/pytorch.py",
+    "convention": 10,
+    "total": 14,
+    "warning": 3,
+    "refactor": 1
+  },
+  {
+    "arquivo": "doctr/datasets/ic03.py",
+    "convention": 11,
+    "total": 13,
+    "refactor": 2
+  },
+  {
+    "arquivo": "doctr/datasets/utils.py",
+    "convention": 9,
+    "total": 12,
+    "warning": 1,
+    "refactor": 2
+  },
+  {
+    "arquivo": "doctr/datasets/generator/base.py",
+    "convention": 3,
+    "total": 12,
+    "refactor": 5,
+    "warning": 4
+  },
+  {
+    "arquivo": "doctr/datasets/wildreceipt.py",
+    "convention": 6,
+    "total": 11,
+    "refactor": 4,
+    "warning": 1
+  },
+  {
+    "arquivo": "doctr/models/classification/textnet/pytorch.py",
+    "convention": 10,
+    "total": 11,
+    "warning": 1
+  },
+  {
+    "arquivo": "doctr/models/detection/core.py",
+    "convention": 7,
+    "total": 11,
+    "refactor": 1,
+    "error": 3
+  },
+  {
+    "arquivo": "doctr/transforms/modules/base.py",
+    "convention": 10,
+    "total": 11,
+    "refactor": 1
+  },
+  {
+    "arquivo": "doctr/utils/reconstitution.py",
+    "convention": 3,
+    "total": 11,
+    "warning": 3,
+    "refactor": 5
+  },
+  {
+    "arquivo": "doctr/datasets/ic13.py",
+    "convention": 7,
+    "total": 10,
+    "refactor": 2,
+    "warning": 1
+  },
+  {
+    "arquivo": "doctr/datasets/svhn.py",
+    "convention": 8,
+    "total": 10,
+    "refactor": 2
+  },
+  {
+    "arquivo": "doctr/datasets/svt.py",
+    "convention": 8,
+    "total": 10,
+    "refactor": 2
+  },
+  {
+    "arquivo": "doctr/datasets/cord.py",
+    "convention": 7,
+    "total": 10,
+    "refactor": 2,
+    "warning": 1
+  },
+  {
+    "arquivo": "doctr/contrib/base.py",
+    "convention": 9,
+    "total": 9
+  },
+  {
+    "arquivo": "doctr/io/image/base.py",
+    "convention": 1,
+    "total": 9,
+    "error": 8
+  },
+  {
+    "arquivo": "doctr/models/recognition/utils.py",
+    "convention": 7,
+    "total": 9,
+    "refactor": 2
+  },
+  {
+    "arquivo": "doctr/datasets/funsd.py",
+    "convention": 6,
+    "total": 8,
+    "refactor": 2
+  },
+  {
+    "arquivo": "doctr/datasets/sroie.py",
+    "convention": 6,
+    "total": 8,
+    "refactor": 2
+  },
+  {
+    "arquivo": "doctr/datasets/datasets/base.py",
+    "convention": 4,
+    "total": 8,
+    "warning": 1,
+    "refactor": 3
+  },
+  {
+    "arquivo": "doctr/models/classification/zoo.py",
+    "convention": 8,
+    "total": 8
+  },
+  {
+    "arquivo": "doctr/models/classification/magc_resnet/pytorch.py",
+    "convention": 4,
+    "total": 8,
+    "refactor": 3,
+    "warning": 1
+  },
+  {
+    "arquivo": "doctr/models/kie_predictor/base.py",
+    "convention": 7,
+    "total": 8,
+    "refactor": 1
+  },
+  {
+    "arquivo": "doctr/models/preprocessor/pytorch.py",
+    "convention": 6,
+    "total": 8,
+    "warning": 1,
+    "error": 1
+  },
+  {
+    "arquivo": "doctr/datasets/detection.py",
+    "convention": 7,
+    "total": 7
+  },
+  {
+    "arquivo": "doctr/datasets/ocr.py",
+    "convention": 5,
+    "total": 7,
+    "refactor": 2
+  },
+  {
+    "arquivo": "doctr/datasets/iiit5k.py",
+    "convention": 4,
+    "total": 6,
+    "refactor": 2
+  },
+  {
+    "arquivo": "doctr/models/classification/vit/pytorch.py",
+    "convention": 4,
+    "total": 6,
+    "refactor": 2
+  },
+  {
+    "arquivo": "doctr/models/detection/zoo.py",
+    "convention": 4,
+    "total": 6,
+    "refactor": 2
+  },
+  {
+    "arquivo": "doctr/utils/data.py",
+    "convention": 5,
+    "total": 6,
+    "warning": 1
+  },
+  {
+    "arquivo": "doctr/utils/multithreading.py",
+    "convention": 6,
+    "total": 6
+  },
+  {
+    "arquivo": "doctr/datasets/mjsynth.py",
+    "convention": 4,
+    "total": 5,
+    "warning": 1
+  },
+  {
+    "arquivo": "doctr/datasets/datasets/pytorch.py",
+    "convention": 3,
+    "total": 5,
+    "refactor": 2
+  },
+  {
+    "arquivo": "doctr/io/image/pytorch.py",
+    "convention": 5,
+    "total": 5
+  },
+  {
+    "arquivo": "doctr/models/classification/predictor/pytorch.py",
+    "convention": 5,
+    "total": 5
+  },
+  {
+    "arquivo": "doctr/models/classification/vgg/pytorch.py",
+    "convention": 5,
+    "total": 5
+  },
+  {
+    "arquivo": "doctr/models/detection/predictor/pytorch.py",
+    "convention": 5,
+    "total": 5
+  },
+  {
+    "arquivo": "doctr/models/layout/zoo.py",
+    "convention": 3,
+    "total": 5,
+    "refactor": 2
+  },
+  {
+    "arquivo": "doctr/models/recognition/predictor/pytorch.py",
+    "convention": 4,
+    "total": 5,
+    "error": 1
+  },
+  {
+    "arquivo": "doctr/datasets/doc_artefacts.py",
+    "convention": 3,
+    "total": 4,
+    "refactor": 1
+  },
+  {
+    "arquivo": "doctr/datasets/iiithws.py",
+    "convention": 3,
+    "total": 4,
+    "warning": 1
+  },
+  {
+    "arquivo": "doctr/datasets/layout.py",
+    "convention": 4,
+    "total": 4
+  },
+  {
+    "arquivo": "doctr/datasets/generator/pytorch.py",
+    "convention": 3,
+    "total": 4,
+    "warning": 1
+  },
+  {
+    "arquivo": "doctr/io/reader.py",
+    "convention": 4,
+    "total": 4
+  },
+  {
+    "arquivo": "doctr/models/factory/hub.py",
+    "convention": 2,
+    "total": 4,
+    "warning": 1,
+    "error": 1
+  },
+  {
+    "arquivo": "doctr/models/layout/predictor/pytorch.py",
+    "convention": 4,
+    "total": 4
+  },
+  {
+    "arquivo": "doctr/file_utils.py",
+    "convention": 1,
+    "total": 3,
+    "warning": 2
+  },
+  {
+    "arquivo": "doctr/datasets/recognition.py",
+    "convention": 3,
+    "total": 3
+  },
+  {
+    "arquivo": "doctr/models/recognition/core.py",
+    "convention": 2,
+    "total": 3,
+    "refactor": 1
+  },
+  {
+    "arquivo": "doctr/models/recognition/zoo.py",
+    "convention": 3,
+    "total": 3
+  },
+  {
+    "arquivo": "doctr/models/recognition/master/base.py",
+    "convention": 1,
+    "total": 3,
+    "refactor": 2
+  },
+  {
+    "arquivo": "doctr/models/recognition/parseq/base.py",
+    "convention": 1,
+    "total": 3,
+    "refactor": 2
+  },
+  {
+    "arquivo": "doctr/models/recognition/predictor/_utils.py",
+    "convention": 3,
+    "total": 3
+  },
+  {
+    "arquivo": "doctr/models/recognition/vitstr/base.py",
+    "convention": 1,
+    "total": 3,
+    "refactor": 2
+  },
+  {
+    "arquivo": "doctr/utils/fonts.py",
+    "convention": 3,
+    "total": 3
+  },
+  {
+    "arquivo": "doctr/datasets/orientation.py",
+    "convention": 2,
+    "total": 2
+  },
+  {
+    "arquivo": "doctr/io/html.py",
+    "convention": 2,
+    "total": 2
+  },
+  {
+    "arquivo": "doctr/io/pdf.py",
+    "convention": 2,
+    "total": 2
+  },
+  {
+    "arquivo": "doctr/models/core.py",
+    "convention": 1,
+    "total": 2,
+    "refactor": 1
+  },
+  {
+    "arquivo": "doctr/transforms/functional/pytorch.py",
+    "convention": 2,
+    "total": 2
+  },
+  {
+    "arquivo": "doctr/utils/common_types.py",
+    "convention": 2,
+    "total": 2
+  },
+  {
+    "arquivo": "doctr/utils/repr.py",
+    "convention": 2,
+    "total": 2
+  },
+  {
+    "arquivo": "doctr/__init__.py",
+    "convention": 1,
+    "total": 1
+  },
+  {
+    "arquivo": "doctr/version.py",
+    "convention": 1,
+    "total": 1
+  },
+  {
+    "arquivo": "doctr/contrib/__init__.py",
+    "convention": 1,
+    "total": 1
+  },
+  {
+    "arquivo": "doctr/datasets/__init__.py",
+    "convention": 1,
+    "total": 1
+  },
+  {
+    "arquivo": "doctr/datasets/datasets/__init__.py",
+    "convention": 1,
+    "total": 1
+  },
+  {
+    "arquivo": "doctr/datasets/generator/__init__.py",
+    "convention": 1,
+    "total": 1
+  },
+  {
+    "arquivo": "doctr/io/__init__.py",
+    "convention": 1,
+    "total": 1
+  },
+  {
+    "arquivo": "doctr/io/image/__init__.py",
+    "convention": 1,
+    "total": 1
+  },
+  {
+    "arquivo": "doctr/models/__init__.py",
+    "convention": 1,
+    "total": 1
+  },
+  {
+    "arquivo": "doctr/models/classification/__init__.py",
+    "convention": 1,
+    "total": 1
+  },
+  {
+    "arquivo": "doctr/models/classification/magc_resnet/__init__.py",
+    "convention": 1,
+    "total": 1
+  },
+  {
+    "arquivo": "doctr/models/classification/mobilenet/__init__.py",
+    "convention": 1,
+    "total": 1
+  },
+  {
+    "arquivo": "doctr/models/classification/predictor/__init__.py",
+    "convention": 1,
+    "total": 1
+  },
+  {
+    "arquivo": "doctr/models/classification/resnet/__init__.py",
+    "convention": 1,
+    "total": 1
+  },
+  {
+    "arquivo": "doctr/models/classification/textnet/__init__.py",
+    "convention": 1,
+    "total": 1
+  },
+  {
+    "arquivo": "doctr/models/classification/vgg/__init__.py",
+    "convention": 1,
+    "total": 1
+  },
+  {
+    "arquivo": "doctr/models/classification/vip/__init__.py",
+    "convention": 1,
+    "total": 1
+  },
+  {
+    "arquivo": "doctr/models/classification/vip/layers/__init__.py",
+    "convention": 1,
+    "total": 1
+  },
+  {
+    "arquivo": "doctr/models/classification/vit/__init__.py",
+    "convention": 1,
+    "total": 1
+  },
+  {
+    "arquivo": "doctr/models/classification/vit_det/__init__.py",
+    "convention": 1,
+    "total": 1
+  },
+  {
+    "arquivo": "doctr/models/classification/vit_det/layers/__init__.py",
+    "convention": 1,
+    "total": 1
+  },
+  {
+    "arquivo": "doctr/models/detection/__init__.py",
+    "convention": 1,
+    "total": 1
+  },
+  {
+    "arquivo": "doctr/models/detection/_utils/__init__.py",
+    "convention": 1,
+    "total": 1
+  },
+  {
+    "arquivo": "doctr/models/detection/_utils/pytorch.py",
+    "convention": 1,
+    "total": 1
+  },
+  {
+    "arquivo": "doctr/models/detection/_utils/base.py",
+    "convention": 1,
+    "total": 1
+  },
+  {
+    "arquivo": "doctr/models/detection/differentiable_binarization/__init__.py",
+    "convention": 1,
+    "total": 1
+  },
+  {
+    "arquivo": "doctr/models/detection/fast/__init__.py",
+    "convention": 1,
+    "total": 1
+  },
+  {
+    "arquivo": "doctr/models/detection/linknet/__init__.py",
+    "convention": 1,
+    "total": 1
+  },
+  {
+    "arquivo": "doctr/models/detection/predictor/__init__.py",
+    "convention": 1,
+    "total": 1
+  },
+  {
+    "arquivo": "doctr/models/factory/__init__.py",
+    "convention": 1,
+    "total": 1
+  },
+  {
+    "arquivo": "doctr/models/kie_predictor/__init__.py",
+    "convention": 1,
+    "total": 1
+  },
+  {
+    "arquivo": "doctr/models/layout/__init__.py",
+    "convention": 1,
+    "total": 1
+  },
+  {
+    "arquivo": "doctr/models/layout/lw_detr/__init__.py",
+    "convention": 1,
+    "total": 1
+  },
+  {
+    "arquivo": "doctr/models/layout/lw_detr/layers/__init__.py",
+    "convention": 1,
+    "total": 1
+  },
+  {
+    "arquivo": "doctr/models/layout/predictor/__init__.py",
+    "convention": 1,
+    "total": 1
+  },
+  {
+    "arquivo": "doctr/models/modules/__init__.py",
+    "convention": 1,
+    "total": 1
+  },
+  {
+    "arquivo": "doctr/models/modules/layers/__init__.py",
+    "convention": 1,
+    "total": 1
+  },
+  {
+    "arquivo": "doctr/models/modules/transformer/__init__.py",
+    "convention": 1,
+    "total": 1
+  },
+  {
+    "arquivo": "doctr/models/modules/vision_transformer/__init__.py",
+    "convention": 1,
+    "total": 1
+  },
+  {
+    "arquivo": "doctr/models/predictor/__init__.py",
+    "convention": 1,
+    "total": 1
+  },
+  {
+    "arquivo": "doctr/models/preprocessor/__init__.py",
+    "convention": 1,
+    "total": 1
+  },
+  {
+    "arquivo": "doctr/models/recognition/__init__.py",
+    "convention": 1,
+    "total": 1
+  },
+  {
+    "arquivo": "doctr/models/recognition/crnn/__init__.py",
+    "convention": 1,
+    "total": 1
+  },
+  {
+    "arquivo": "doctr/models/recognition/master/__init__.py",
+    "convention": 1,
+    "total": 1
+  },
+  {
+    "arquivo": "doctr/models/recognition/parseq/__init__.py",
+    "convention": 1,
+    "total": 1
+  },
+  {
+    "arquivo": "doctr/models/recognition/predictor/__init__.py",
+    "convention": 1,
+    "total": 1
+  },
+  {
+    "arquivo": "doctr/models/recognition/sar/__init__.py",
+    "convention": 1,
+    "total": 1
+  },
+  {
+    "arquivo": "doctr/models/recognition/viptr/__init__.py",
+    "convention": 1,
+    "total": 1
+  },
+  {
+    "arquivo": "doctr/models/recognition/vitstr/__init__.py",
+    "convention": 1,
+    "total": 1
+  },
+  {
+    "arquivo": "doctr/models/utils/__init__.py",
+    "convention": 1,
+    "total": 1
+  },
+  {
+    "arquivo": "doctr/transforms/__init__.py",
+    "convention": 1,
+    "total": 1
+  },
+  {
+    "arquivo": "doctr/transforms/functional/__init__.py",
+    "convention": 1,
+    "total": 1
+  },
+  {
+    "arquivo": "doctr/transforms/modules/__init__.py",
+    "convention": 1,
+    "total": 1
+  },
+  {
+    "arquivo": "doctr/utils/__init__.py",
+    "convention": 1,
+    "total": 1
+  }
+]
